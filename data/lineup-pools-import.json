@@ -1835,10 +1835,10 @@
       "name": "Michal Šebesta",
       "position": "F",
       "role": "C",
-      "club": "HC Vítkovice",
-      "jerseyNumber": null,
+      "club": "HC Vítkovice U20",
+      "jerseyNumber": 25,
       "poolKey": "repre_u20",
-      "league": "Tipsport Extraliga"
+      "league": "ELJ"
     },
     {
       "id": "cand_c51ce93274772f819f68b9cc",
@@ -1956,7 +1956,7 @@
       "position": "D",
       "role": "RB",
       "club": "Red Deer Rebels",
-      "jerseyNumber": null,
+      "jerseyNumber": 8,
       "poolKey": "repre_u20",
       "league": "WHL"
     },
@@ -2004,7 +2004,7 @@
       "id": "cand_ca2b46ac78ead5cae0008821",
       "name": "Tomáš Poletín",
       "position": "F",
-      "role": "LW",
+      "role": "C",
       "club": "Kelowna Rockets",
       "jerseyNumber": 18,
       "poolKey": "repre_u20",
@@ -2046,7 +2046,7 @@
       "position": "D",
       "role": "D",
       "club": "Ottawa 67's",
-      "jerseyNumber": 13,
+      "jerseyNumber": 14,
       "poolKey": "repre_u20",
       "league": "OHL"
     },
@@ -2206,7 +2206,7 @@
       "position": "F",
       "role": "C/LW",
       "club": "Miami Univ.",
-      "jerseyNumber": 23,
+      "jerseyNumber": 11,
       "poolKey": "repre_u20",
       "league": "NCAA"
     },
@@ -2269,6 +2269,36 @@
       "jerseyNumber": 17,
       "poolKey": "repre_u20",
       "league": "WHL"
+    },
+    {
+      "id": "u20_5d1d86ecd86d820828d01720",
+      "name": "Lukáš Kachlíř",
+      "position": "D",
+      "role": "D",
+      "club": "Bílí Tygři Liberec U20",
+      "jerseyNumber": 4,
+      "poolKey": "repre_u20",
+      "league": "ELJ"
+    },
+    {
+      "id": "u20_a4280f471e358d8ecdb4e043",
+      "name": "Matyáš Michálek",
+      "position": "D",
+      "role": "D",
+      "club": "HC Sparta Praha U20",
+      "jerseyNumber": null,
+      "poolKey": "repre_u20",
+      "league": "ELJ"
+    },
+    {
+      "id": "u20_52ea62f2d95368289f58cbec",
+      "name": "Viktor Šámal",
+      "position": "F",
+      "role": "LW",
+      "club": "HC Litvínov",
+      "jerseyNumber": 26,
+      "poolKey": "repre_u20",
+      "league": "Tipsport Extraliga"
     },
     {
       "id": "cand_25c6ba5ac33ed9c4889925c3",
